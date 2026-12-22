@@ -1,0 +1,21 @@
+{
+  "transactions": [
+    {
+      "title": "lunch",
+      "amount": "200",
+      "type": "Expense",
+      "category": "Food",
+      "date": "2026-12-22",
+      "id": "l58cV6pr41o"
+    },
+    {
+      "title": "salary",
+      "amount": "30000",
+      "type": "Income",
+      "category": "salary",
+      "date": "2026-12-22",
+      "id": "2bpaDyFz6uY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
